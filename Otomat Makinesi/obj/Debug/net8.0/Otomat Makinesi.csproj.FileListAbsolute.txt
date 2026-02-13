@@ -1,0 +1,28 @@
+D:\C# kursu\Otomat Makinesi\Otomat Makinesi\bin\Debug\net8.0\Otomat Makinesi.exe
+D:\C# kursu\Otomat Makinesi\Otomat Makinesi\bin\Debug\net8.0\Otomat Makinesi.deps.json
+D:\C# kursu\Otomat Makinesi\Otomat Makinesi\bin\Debug\net8.0\Otomat Makinesi.runtimeconfig.json
+D:\C# kursu\Otomat Makinesi\Otomat Makinesi\bin\Debug\net8.0\Otomat Makinesi.dll
+D:\C# kursu\Otomat Makinesi\Otomat Makinesi\bin\Debug\net8.0\Otomat Makinesi.pdb
+D:\C# kursu\Otomat Makinesi\Otomat Makinesi\obj\Debug\net8.0\Otomat Makinesi.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# kursu\Otomat Makinesi\Otomat Makinesi\obj\Debug\net8.0\Otomat Makinesi.AssemblyInfoInputs.cache
+D:\C# kursu\Otomat Makinesi\Otomat Makinesi\obj\Debug\net8.0\Otomat Makinesi.AssemblyInfo.cs
+D:\C# kursu\Otomat Makinesi\Otomat Makinesi\obj\Debug\net8.0\Otomat Makinesi.csproj.CoreCompileInputs.cache
+D:\C# kursu\Otomat Makinesi\Otomat Makinesi\obj\Debug\net8.0\Otomat Makinesi.dll
+D:\C# kursu\Otomat Makinesi\Otomat Makinesi\obj\Debug\net8.0\refint\Otomat Makinesi.dll
+D:\C# kursu\Otomat Makinesi\Otomat Makinesi\obj\Debug\net8.0\Otomat Makinesi.pdb
+D:\C# kursu\Otomat Makinesi\Otomat Makinesi\obj\Debug\net8.0\Otomat Makinesi.genruntimeconfig.cache
+D:\C# kursu\Otomat Makinesi\Otomat Makinesi\obj\Debug\net8.0\ref\Otomat Makinesi.dll
+C:\Users\TiTaN-PC\Desktop\Otomat Makinesi\Otomat Makinesi\obj\Debug\net8.0\Otomat Makinesi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TiTaN-PC\Desktop\Otomat Makinesi\Otomat Makinesi\obj\Debug\net8.0\Otomat Makinesi.AssemblyInfoInputs.cache
+C:\Users\TiTaN-PC\Desktop\Otomat Makinesi\Otomat Makinesi\obj\Debug\net8.0\Otomat Makinesi.AssemblyInfo.cs
+C:\Users\TiTaN-PC\Desktop\Otomat Makinesi\Otomat Makinesi\obj\Debug\net8.0\Otomat Makinesi.csproj.CoreCompileInputs.cache
+C:\Users\TiTaN-PC\Desktop\Otomat Makinesi\Otomat Makinesi\obj\Debug\net8.0\Otomat Makinesi.dll
+C:\Users\TiTaN-PC\Desktop\Otomat Makinesi\Otomat Makinesi\obj\Debug\net8.0\refint\Otomat Makinesi.dll
+C:\Users\TiTaN-PC\Desktop\Otomat Makinesi\Otomat Makinesi\obj\Debug\net8.0\Otomat Makinesi.pdb
+C:\Users\TiTaN-PC\Desktop\Otomat Makinesi\Otomat Makinesi\bin\Debug\net8.0\Otomat Makinesi.exe
+C:\Users\TiTaN-PC\Desktop\Otomat Makinesi\Otomat Makinesi\bin\Debug\net8.0\Otomat Makinesi.deps.json
+C:\Users\TiTaN-PC\Desktop\Otomat Makinesi\Otomat Makinesi\bin\Debug\net8.0\Otomat Makinesi.runtimeconfig.json
+C:\Users\TiTaN-PC\Desktop\Otomat Makinesi\Otomat Makinesi\bin\Debug\net8.0\Otomat Makinesi.dll
+C:\Users\TiTaN-PC\Desktop\Otomat Makinesi\Otomat Makinesi\bin\Debug\net8.0\Otomat Makinesi.pdb
+C:\Users\TiTaN-PC\Desktop\Otomat Makinesi\Otomat Makinesi\obj\Debug\net8.0\Otomat Makinesi.genruntimeconfig.cache
+C:\Users\TiTaN-PC\Desktop\Otomat Makinesi\Otomat Makinesi\obj\Debug\net8.0\ref\Otomat Makinesi.dll

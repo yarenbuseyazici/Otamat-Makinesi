@@ -1,0 +1,28 @@
+        ******************************OTOMAT MAKÝNESÝ***********************************
+***************************************************************************
+ürünler ve fiyatlarý önceden tanýmlanacak
+Ýçecekler:Fanta:40,Kola:40,Su:15,Meyve suyu:25,Enerji Ýçeceði:50
+Atýþtýrmalýklar:Çikolata :30,cips:50,Kuru_Yemiþ:25,Bisküvi:35,Kek:20
+Kiþisel bakým:Islak mendil:25,mendil:15,dezenfektan:30,maske:35,eldiven:35
+***************************************************************************
+Program baþlarken kullanýcýya ürünler ve fiyatlarý lisitelenecek
+***************************************************************************
+kullanýcýdan bir katogri seçmesi beklenecek
+kullanýcýdan bir ürün seçmesi beklenecek
+ürün seçildikten sonra para giriþi yapýlacak
+yatýran para yeterli ise "afiyet olsun"
+yatýrýlan para fazla ise "afiyet olsun para üstü:10 alýnýz."
+yatýrýlan para az ise "yetersiz bakiye" "Para ekle 1, Para iade 2"
+***************************************************************************
+ADMÝN PANEL
+************
+Yeni ürün ekle 1
+****************
+Ürün Güncelle 2
+***************
+Ürün Sil 3
+****************
+Ürünleri Listele 4
+*******************
+Günsonu toplam satýþ 5
+***********************
